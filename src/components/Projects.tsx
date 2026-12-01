@@ -6,6 +6,14 @@ import { Button } from "@/components/ui/button";
 
 const projects = [
   {
+    title: "CivicFlow: Agentic AI for Autonomous Complaint Management",
+    description: "An Agentic AI system that automates complaint classification, semantic-geospatial duplicate detection, dynamic prioritization, and intelligent workforce allocation using LangGraph and OR-Tools CP-SAT.",
+    impact: "Autonomous Complaint Resolution & Fair Workforce Allocation",
+    tags: ["Python", "Agentic AI", "LangGraph", "PyTorch", "DistilBERT", "Sentence Transformers", "OR-Tools"],
+    color: "from-blue-600 to-indigo-400",
+    link: "https://github.com/AnujKumar1204/CivicFlow-AI",
+  },
+  {
     title: "Veritas: Multi-Agent RAG-Based Fact Verification System",
     description: "Multi-agent RAG-based fact verification system that performs claim extraction,semantic retrieval,evidence ranking, and automated verdict generation using retrieved knowledge from Wikipedia.",
     impact: "Reducing Gpt Hallucinations",
