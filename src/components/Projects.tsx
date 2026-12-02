@@ -5,18 +5,16 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 const projects = [
- {
-  title: "CivicFlow: Agentic AI for Autonomous Complaint Management",
-  role: "AI Engineer",
-  description: "An Agentic AI-powered campus complaint management system featuring three dedicated dashboards for students, staff, and administrators. Integrates GPS-based complaint reporting, automated classification using fine-tuned DistilBERT, semantic-geospatial duplicate detection, dynamic incident prioritization, and autonomous workforce allocation with fair scheduling using LangGraph and OR-Tools CP-SAT.",
-  impact: "Automated Complaint Management & Fair Workforce Allocation",
-  tags: ["Python", "Agentic AI", "LangGraph", "PyTorch", "DistilBERT", "Sentence Transformers", "OR-Tools"],
-  color: "from-blue-600 to-indigo-400",
-  link: "https://github.com/AnujKumar1204/CivicFlow-AI", // Add CivicFlow GitHub link
-},
+  {
+    title: "CivicFlow: Agentic AI for Autonomous Complaint Management",
+    description: "An Agentic AI system that automates complaint classification, semantic-geospatial duplicate detection, dynamic prioritization, and intelligent workforce allocation using LangGraph and OR-Tools CP-SAT.",
+    impact: "Autonomous Complaint Resolution & Fair Workforce Allocation",
+    tags: ["Python", "Agentic AI", "LangGraph", "PyTorch", "DistilBERT", "Sentence Transformers", "OR-Tools"],
+    color: "from-blue-600 to-indigo-400",
+    link: "https://github.com/AnujKumar1204/CivicFlow-AI",
+  },
   {
     title: "Veritas: Multi-Agent RAG-Based Fact Verification System",
-    role: "AI Engineer",
     description: "Multi-agent RAG-based fact verification system that performs claim extraction,semantic retrieval,evidence ranking, and automated verdict generation using retrieved knowledge from Wikipedia.",
     impact: "Reducing Gpt Hallucinations",
     tags: ["Python", "RAG", "LangChain", "FAISS", "Transformers", "Wikipedia API", "Gemini API"],
@@ -25,17 +23,14 @@ const projects = [
   },
   {
     title: "Sauron: Traffic Management System",
-    role: "AI Engineer",
     description: "Designed and trained a Random Forest model to dynamically optimize traffic signal timing at a four-way intersection, reducing static wait-time inefficiencies.",
     impact: "Reduced Traffic time",
     tags: ["Python", "Random Forest", "Streamlit", "Machine Learning"],
     color: "from-cyan-500 to-teal-400",
     link: "https://github.com/AnujKumar1204/Sauron",
   },
-
   {
     title: "Book Recommendation System",
-    role: "AI Engineer",
     description: "Built a KNN-based book recommendation system that recommends similar books using content similarity.",
     // impact: "",
     tags: ["Python", "K-Nearest Neighbors (KNN)", "Streamlit", "Machine Learning"],
@@ -124,6 +119,7 @@ const Projects = () => {
         className="relative h-[300px] flex items-start justify-center pt-8"
         onMouseEnter={() => setIsAutoPlaying(false)}
         onMouseLeave={() => setIsAutoPlaying(true)}
+        onTouchStart={() => setIsAutoPlaying(false)}
       >
         {/* Left Navigation Arrow */}
         <motion.div
@@ -194,9 +190,9 @@ const Projects = () => {
                   <div className="absolute top-1/4 right-0 w-1 h-20 bg-white/20 rounded-full" />
 
                   {/* Content */}
-                  <div className="flex-1 flex flex-col justify-between relative z-10 pt-2">
+                  <div className="flex-1 min-h-0 flex flex-col relative z-10 pt-2">
                     {/* Tags at top */}
-                    <div className="flex flex-wrap gap-1.5 mb-3">
+                    <div className="flex flex-wrap gap-1.5 mb-3 shrink-0">
                       {project.tags.map((tag) => (
                         <Badge
                           key={tag}
@@ -208,7 +204,7 @@ const Projects = () => {
                     </div>
 
                     {/* Main content area */}
-                    <div className="flex-1 flex flex-col justify-center">
+                    <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pr-2 touch-pan-y">
                       {/* Title */}
                       <h3 className="text-xl font-display font-bold text-white mb-3 leading-tight">
                         {project.title}
@@ -221,7 +217,7 @@ const Projects = () => {
 
                       {/* Impact */}
                       <p className="text-white/95 text-xs font-semibold flex items-center gap-1.5">
-                        <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
+                        <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-white/90" />
                         {project.impact}
                       </p>
                     </div>
@@ -229,6 +225,7 @@ const Projects = () => {
                     {/* View button - only on center card */}
                     {project.position === 0 && (
                       <motion.div
+                        className="shrink-0"
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.15, duration: 0.3 }}
