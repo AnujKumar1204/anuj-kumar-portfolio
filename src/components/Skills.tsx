@@ -37,6 +37,7 @@ const skillCategories = [
     skills: [
       { name: "RAG", proficiency: 92 },
       { name: "LangChain", proficiency: 80 },
+      { name: "LangGraph", proficiency: 88 },
       { name: "Hugging Face Transformers", proficiency: 85 },
       { name: "Semantic Search", proficiency: 80 },
       { name: "Vector Search", proficiency: 80 },
@@ -49,6 +50,7 @@ const skillCategories = [
     gradient: "from-amber-500 via-orange-500 to-red-500",
     skills: [
       { name: "TensorFlow", proficiency: 88 },
+      { name: "PyTorch", proficiency: 88 },
       { name: "Keras", proficiency: 87 },
       { name: "Scikit-learn", proficiency: 90 },
       { name: "OpenCV", proficiency: 80 },
