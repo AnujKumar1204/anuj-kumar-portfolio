@@ -5,16 +5,18 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 const projects = [
-  {
-    title: "CivicFlow: Agentic AI for Autonomous Complaint Management",
-    description: "An Agentic AI system that automates complaint classification, semantic-geospatial duplicate detection, dynamic prioritization, and intelligent workforce allocation using LangGraph and OR-Tools CP-SAT.",
-    impact: "Autonomous Complaint Resolution & Fair Workforce Allocation",
-    tags: ["Python", "Agentic AI", "LangGraph", "PyTorch", "DistilBERT", "Sentence Transformers", "OR-Tools"],
-    color: "from-blue-600 to-indigo-400",
-    link: "https://github.com/AnujKumar1204/CivicFlow-AI",
-  },
+ {
+  title: "CivicFlow: Agentic AI for Autonomous Complaint Management",
+  role: "AI Engineer",
+  description: "An Agentic AI-powered campus complaint management system featuring three dedicated dashboards for students, staff, and administrators. Integrates GPS-based complaint reporting, automated classification using fine-tuned DistilBERT, semantic-geospatial duplicate detection, dynamic incident prioritization, and autonomous workforce allocation with fair scheduling using LangGraph and OR-Tools CP-SAT.",
+  impact: "Automated Complaint Management & Fair Workforce Allocation",
+  tags: ["Python", "Agentic AI", "LangGraph", "PyTorch", "DistilBERT", "Sentence Transformers", "OR-Tools"],
+  color: "from-blue-600 to-indigo-400",
+  link: "https://github.com/AnujKumar1204/CivicFlow-AI", // Add CivicFlow GitHub link
+},
   {
     title: "Veritas: Multi-Agent RAG-Based Fact Verification System",
+    role: "AI Engineer",
     description: "Multi-agent RAG-based fact verification system that performs claim extraction,semantic retrieval,evidence ranking, and automated verdict generation using retrieved knowledge from Wikipedia.",
     impact: "Reducing Gpt Hallucinations",
     tags: ["Python", "RAG", "LangChain", "FAISS", "Transformers", "Wikipedia API", "Gemini API"],
@@ -23,6 +25,7 @@ const projects = [
   },
   {
     title: "Sauron: Traffic Management System",
+    role: "AI Engineer",
     description: "Designed and trained a Random Forest model to dynamically optimize traffic signal timing at a four-way intersection, reducing static wait-time inefficiencies.",
     impact: "Reduced Traffic time",
     tags: ["Python", "Random Forest", "Streamlit", "Machine Learning"],
@@ -32,6 +35,7 @@ const projects = [
 
   {
     title: "Book Recommendation System",
+    role: "AI Engineer",
     description: "Built a KNN-based book recommendation system that recommends similar books using content similarity.",
     // impact: "",
     tags: ["Python", "K-Nearest Neighbors (KNN)", "Streamlit", "Machine Learning"],
